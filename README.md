@@ -2,6 +2,8 @@
 
 물리엔진 실험용 코드
 
+![중력 물리엔진 스크린샷](./assets/gravity-example.png)
+
 물리엔진의 오브젝트 렌더링엔 LibGDX 를 사용합니다
 
 * Linux / MacOS: `./gradlew run`
